@@ -1,0 +1,442 @@
+
+    <!doctype html>
+    <html>
+    <head>
+      <meta charset="utf-8"/>
+      <title>Automation Dashboard</title>
+      <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; padding: 30px; background: #f8fafc; color: #333; }
+        .header-bar { background: linear-gradient(90deg, #1e3a8a, #2563eb); color: white; padding: 16px 22px; border-radius: 8px; font-size: 1.4em; font-weight: 600; margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        th, td { padding: 12px 14px; border: 1px solid #e5e7eb; text-align: left; font-size: 13px; }
+        th { background: #1f2937; color: white; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        tr:hover { background: #f0f4f8; }
+        a { color: #2563eb; text-decoration: none; font-weight: 500; }
+        a:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="header-bar">Project Validation Dashboard: OrangeTheory</div>
+      <table>
+        <thead>
+          <tr>
+            <th>Page Name</th>
+            <th>Target Sheet</th>
+            <th>Report (Live Link)</th>
+            <th>Total Checked</th>
+            <th>Text Matches</th>
+            <th>Text Mismatches</th>
+            <th>Not Found</th>
+            <th>Expected VS Actual Redirect Status</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>fr-CA</td>
+        <td><a href="./Terms_Of_Use_Page_fr-CA.html" target="_blank">https://orangetheory.com/fr-ca/terms-of-use</a></td>
+        <td>115</td>
+        <td style="color:green; font-weight:600;">115</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 2</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 2</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-CA</td>
+        <td><a href="./Terms_Of_Use_Page_en-CA.html" target="_blank">https://orangetheory.com/en-ca/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use page</td>
+        <td>en-US</td>
+        <td><a href="./Terms_Of_Use_page_en-US.html" target="_blank">https://orangetheory.com/en-us/terms-of-use</a></td>
+        <td>121</td>
+        <td style="color:green; font-weight:600;">121</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-CO</td>
+        <td><a href="./Terms_Of_Use_Page_en-CO.html" target="_blank">https://orangetheory.com/en-co/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-CR</td>
+        <td><a href="./Terms_Of_Use_Page_en-CR.html" target="_blank">https://orangetheory.com/en-cr/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>es-CO</td>
+        <td><a href="./Terms_Of_Use_Page_es-CO.html" target="_blank">https://orangetheory.com/es-co/terms-of-use</a></td>
+        <td>112</td>
+        <td style="color:green; font-weight:600;">112</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 10</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-DO</td>
+        <td><a href="./Terms_Of_Use_Page_en-DO.html" target="_blank">https://orangetheory.com/en-do/terms-of-use</a></td>
+        <td>118</td>
+        <td style="color:green; font-weight:600;">118</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>es-CR</td>
+        <td><a href="./Terms_Of_Use_Page_es-CR.html" target="_blank">https://orangetheory.com/es-cr/terms-of-use</a></td>
+        <td>112</td>
+        <td style="color:green; font-weight:600;">112</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 8</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 2</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>es-DO</td>
+        <td><a href="./Terms_Of_Use_Page_es-DO.html" target="_blank">https://orangetheory.com/es-do/terms-of-use</a></td>
+        <td>113</td>
+        <td style="color:green; font-weight:600;">113</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 10</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-GT</td>
+        <td><a href="./Terms_Of_Use_Page_en-GT.html" target="_blank">https://orangetheory.com/en-gt/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-MX</td>
+        <td><a href="./Terms_Of_Use_Page_en-MX.html" target="_blank">https://orangetheory.com/en-mx/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>es-GT</td>
+        <td><a href="./Terms_Of_Use_Page_es-GT.html" target="_blank">https://orangetheory.com/es-gt/terms-of-use</a></td>
+        <td>112</td>
+        <td style="color:green; font-weight:600;">112</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 10</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-PA</td>
+        <td><a href="./Terms_Of_Use_Page_en-PA.html" target="_blank">https://orangetheory.com/en-pa/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>es-MX</td>
+        <td><a href="./Terms_Of_Use_Page_es-MX.html" target="_blank">https://orangetheory.com/es-mx/terms-of-use</a></td>
+        <td>112</td>
+        <td style="color:green; font-weight:600;">112</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 8</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 2</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>es-PA</td>
+        <td><a href="./Terms_Of_Use_Page_es-PA.html" target="_blank">https://orangetheory.com/es-pa/terms-of-use</a></td>
+        <td>112</td>
+        <td style="color:green; font-weight:600;">112</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 8</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 2</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-AU</td>
+        <td><a href="./Terms_Of_Use_Page_en-AU.html" target="_blank">https://orangetheory.com/en-au/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-PR</td>
+        <td><a href="./Terms_Of_Use_Page_en-PR.html" target="_blank">https://orangetheory.com/en-pr/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>es-PR</td>
+        <td><a href="./Terms_Of_Use_Page_es-PR.html" target="_blank">https://orangetheory.com/es-pr/terms-of-use</a></td>
+        <td>112</td>
+        <td style="color:green; font-weight:600;">112</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 10</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-JP</td>
+        <td><a href="./Terms_Of_Use_Page_en-JP.html" target="_blank">https://orangetheory.com/en-jp/terms-of-use</a></td>
+        <td>65</td>
+        <td style="color:green; font-weight:600;">65</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 0</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>ja-JP</td>
+        <td><a href="./Terms_Of_Use_Page_ja-JP.html" target="_blank">https://orangetheory.com/ja-jp/terms-of-use</a></td>
+        <td>66</td>
+        <td style="color:green; font-weight:600;">66</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 0</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-IN</td>
+        <td><a href="./Terms_Of_Use_Page_en-IN.html" target="_blank">https://orangetheory.com/en-in/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-DE</td>
+        <td><a href="./Terms_Of_Use_Page_en-DE.html" target="_blank">https://orangetheory.com/en-de/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>de-DE</td>
+        <td><a href="./Terms_Of_Use_Page_de-DE.html" target="_blank">https://orangetheory.com/de-de/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>es-ES</td>
+        <td><a href="./Terms_Of_Use_Page_es-ES.html" target="_blank">https://orangetheory.com/es-es/terms-of-use</a></td>
+        <td>49</td>
+        <td style="color:green; font-weight:600;">49</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 2</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-ES</td>
+        <td><a href="./Terms_Of_Use_Page_en-ES.html" target="_blank">https://orangetheory.com/en-es/terms-of-use</a></td>
+        <td>59</td>
+        <td style="color:green; font-weight:600;">59</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 1</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-BH</td>
+        <td><a href="./Terms_Of_Use_Page_en-BH.html" target="_blank">https://orangetheory.com/en-bh/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-KW</td>
+        <td><a href="./Terms_Of_Use_Page_en-KW.html" target="_blank">https://orangetheory.com/en-kw/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-QA</td>
+        <td><a href="./Terms_Of_Use_Page_en-QA.html" target="_blank">https://orangetheory.com/en-qa/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Terms Of Use Page</td>
+        <td>en-SA</td>
+        <td><a href="./Terms_Of_Use_Page_en-SA.html" target="_blank">https://orangetheory.com/en-sa/terms-of-use</a></td>
+        <td>117</td>
+        <td style="color:green; font-weight:600;">117</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 4</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 1</span>
+        </td>
+      </tr></tbody>
+      </table>
+    </body>
+    </html>
