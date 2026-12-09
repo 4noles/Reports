@@ -1,0 +1,288 @@
+
+    <!doctype html>
+    <html>
+    <head>
+      <meta charset="utf-8"/>
+      <title>Automation Dashboard</title>
+      <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; padding: 30px; background: #f8fafc; color: #333; }
+        .header-bar { background: linear-gradient(90deg, #1e3a8a, #2563eb); color: white; padding: 16px 22px; border-radius: 8px; font-size: 1.4em; font-weight: 600; margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        th, td { padding: 12px 14px; border: 1px solid #e5e7eb; text-align: left; font-size: 13px; }
+        th { background: #1f2937; color: white; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        tr:hover { background: #f0f4f8; }
+        a { color: #2563eb; text-decoration: none; font-weight: 500; }
+        a:hover { text-decoration: underline; }
+      </style>
+    </head>
+    <body>
+      <div class="header-bar">Project Validation Dashboard: OrangeTheory</div>
+      <table>
+        <thead>
+          <tr>
+            <th>Page Name</th>
+            <th>Target Sheet</th>
+            <th>Report (Live Link)</th>
+            <th>Total Checked</th>
+            <th>Text Matches</th>
+            <th>Text Mismatches</th>
+            <th>Not Found</th>
+            <th>Expected VS Actual Redirect Status</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td>[City Category] Atlanta</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Atlanta_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/atlanta-georgia</a></td>
+        <td>93</td>
+        <td style="color:green; font-weight:600;">93</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 13</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Austin</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Austin_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/austin-texas</a></td>
+        <td>93</td>
+        <td style="color:green; font-weight:600;">93</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 13</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Chicago</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Chicago_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/chicago-illinois</a></td>
+        <td>105</td>
+        <td style="color:green; font-weight:600;">105</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 17</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Houston</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Houston_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/houston-texas</a></td>
+        <td>90</td>
+        <td style="color:green; font-weight:600;">90</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 12</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] New York</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_New_York_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/new-york-new-york</a></td>
+        <td>84</td>
+        <td style="color:green; font-weight:600;">84</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 10</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] San Antonio</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_San_Antonio_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/san-antonio-texas</a></td>
+        <td>84</td>
+        <td style="color:green; font-weight:600;">84</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 10</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] San Diego</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_San_Diego_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/san-diego-california</a></td>
+        <td>81</td>
+        <td style="color:green; font-weight:600;">81</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 9</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Denver</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Denver_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/denver-colorado</a></td>
+        <td>81</td>
+        <td style="color:green; font-weight:600;">81</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 9</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Los Angeles</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Los_Angeles_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/los-angeles-california</a></td>
+        <td>81</td>
+        <td style="color:green; font-weight:600;">81</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 9</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Charlotte</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Charlotte_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/charlotte-north-carolina</a></td>
+        <td>78</td>
+        <td style="color:green; font-weight:600;">78</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 8</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Alexandria</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Alexandria_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/alexandria-virginia</a></td>
+        <td>78</td>
+        <td style="color:green; font-weight:600;">78</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 8</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Washington</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Washington_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/washington-district-of-columbia</a></td>
+        <td>78</td>
+        <td style="color:green; font-weight:600;">78</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 8</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Seattle</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Seattle_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/seattle-washington</a></td>
+        <td>78</td>
+        <td style="color:green; font-weight:600;">78</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 8</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Miami</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Miami_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/miami-florida</a></td>
+        <td>75</td>
+        <td style="color:green; font-weight:600;">75</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 7</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Phoenix</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Phoenix_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/phoenix-arizona</a></td>
+        <td>78</td>
+        <td style="color:green; font-weight:600;">78</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 8</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Jacksonville</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Jacksonville_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/jacksonville-florida</a></td>
+        <td>75</td>
+        <td style="color:green; font-weight:600;">75</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 7</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Portland</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Portland_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/portland-oregon</a></td>
+        <td>75</td>
+        <td style="color:green; font-weight:600;">75</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 7</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>[City Category] Brooklyn</td>
+        <td>en-US</td>
+        <td><a href="./[City_Category]_Brooklyn_en-US.html" target="_blank">https://www.orangetheory.com/en-us/cities/brooklyn-new-york</a></td>
+        <td>75</td>
+        <td style="color:green; font-weight:600;">75</td>
+        <td style="color:red; font-weight:600;">0</td>
+        <td>0</td>
+        <td>
+          <span style="color:green; font-weight:600;">PASSED: 7</span> / 
+          <span style="color:red; font-weight:600;">FAILED: 0</span>
+        </td>
+      </tr></tbody>
+      </table>
+    </body>
+    </html>
